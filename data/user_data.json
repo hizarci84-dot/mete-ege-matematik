@@ -3642,6 +3642,31 @@
       ],
       "net": 10,
       "scorePercent": 83
+    },
+    {
+      "id": "sub_1795953823573",
+      "submittedAt": "2026-11-29T12:03:43.573Z",
+      "studentId": "mete",
+      "assignmentId": "asgn_mete_59",
+      "testId": "cap-t1-ogr-18",
+      "bookId": "cap-9",
+      "themeName": "1. Tema: Sayılar",
+      "topicName": "1.5 Önerme, İşlem Özellikleri ve Özdeşlikler",
+      "testTitle": "Önermelerin Sembolik Dille İfadesi",
+      "testNum": "Öğreniyorum 18",
+      "pages": "56-57",
+      "date": "2026-11-20",
+      "qCount": 23,
+      "correct": 22,
+      "wrong": 1,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 21.75,
+      "scorePercent": 96
     }
   ],
   "mockExams": [
@@ -5976,5 +6001,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-11-29T11:58:28.373Z"
+  "updated_at": "2026-11-29T12:03:44.785Z"
 }
