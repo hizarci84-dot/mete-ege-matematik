@@ -3585,6 +3585,31 @@
       ],
       "net": 14,
       "scorePercent": 93
+    },
+    {
+      "id": "sub_1795953452592",
+      "submittedAt": "2026-11-29T11:57:32.592Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_70",
+      "testId": "orig-t1-test-40",
+      "bookId": "orijinal-9",
+      "themeName": "1. Tema: Sayılar",
+      "topicName": "1.5 Önerme, İşlem Özellikleri ve Özdeşlikler",
+      "testTitle": "Üslü Denklemler ve İç İçe Kökler Test 1",
+      "testNum": "Test 40",
+      "pages": "61-62",
+      "date": "2026-11-28",
+      "qCount": 13,
+      "correct": 13,
+      "wrong": 0,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 13,
+      "scorePercent": 100
     }
   ],
   "mockExams": [
@@ -5894,5 +5919,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-11-29T11:57:03.709Z"
+  "updated_at": "2026-11-29T11:57:33.872Z"
 }
