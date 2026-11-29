@@ -3667,6 +3667,31 @@
       "questionPhotos": [],
       "net": 21.75,
       "scorePercent": 96
+    },
+    {
+      "id": "sub_1795953970862",
+      "submittedAt": "2026-11-29T12:06:10.862Z",
+      "studentId": "mete",
+      "assignmentId": "asgn_mete_61",
+      "testId": "cap-t1-ogr-19",
+      "bookId": "cap-9",
+      "themeName": "1. Tema: Sayılar",
+      "topicName": "1.5 Önerme, İşlem Özellikleri ve Özdeşlikler",
+      "testTitle": "Sayı Kümelerinin İşlem Özellikleri",
+      "testNum": "Öğreniyorum 19",
+      "pages": "58-59",
+      "date": "2026-11-21",
+      "qCount": 36,
+      "correct": 34,
+      "wrong": 2,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 33.5,
+      "scorePercent": 94
     }
   ],
   "mockExams": [
@@ -6001,5 +6026,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-11-29T12:03:44.785Z"
+  "updated_at": "2026-11-29T12:06:12.075Z"
 }
