@@ -3610,6 +3610,38 @@
       "questionPhotos": [],
       "net": 13,
       "scorePercent": 100
+    },
+    {
+      "id": "sub_1795953501872",
+      "submittedAt": "2026-11-29T11:58:21.872Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_69",
+      "testId": "cap-t1-pek-7",
+      "bookId": "cap-9",
+      "themeName": "1. Tema: Sayılar",
+      "topicName": "1.5 Önerme, İşlem Özellikleri ve Özdeşlikler",
+      "testTitle": "Özdeşlikler ve Önerme - Test 1",
+      "testNum": "Pekiştiriyorum 7",
+      "pages": "66-67",
+      "date": "2026-11-28",
+      "qCount": 12,
+      "correct": 10,
+      "wrong": 0,
+      "empty": 2,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [
+        {
+          "id": "qimg_1795953490986_0",
+          "url": "/uploads/question_1795953490845_w8u3pb.jpg",
+          "questionNo": "Soru 1",
+          "note": ""
+        }
+      ],
+      "net": 10,
+      "scorePercent": 83
     }
   ],
   "mockExams": [
@@ -3799,6 +3831,26 @@
     }
   ],
   "unsolvedQuestions": [
+    {
+      "id": "qimg_1795953490986_0",
+      "submissionId": "sub_1795953501872",
+      "studentId": "ege",
+      "studentName": "Ege",
+      "testId": "cap-t1-pek-7",
+      "assignmentId": "asgn_ege_69",
+      "themeName": "1. Tema: Sayılar",
+      "topicName": "1.5 Önerme, İşlem Özellikleri ve Özdeşlikler",
+      "testTitle": "Özdeşlikler ve Önerme - Test 1",
+      "testNum": "Pekiştiriyorum 7",
+      "pages": "66-67",
+      "questionNo": "Soru 1",
+      "note": "",
+      "imageUrl": "/uploads/question_1795953490845_w8u3pb.jpg",
+      "createdAt": "2026-11-29T11:58:21.872Z",
+      "status": "pending",
+      "teacherReply": "",
+      "teacherReplyAt": null
+    },
     {
       "id": "qimg_1795953416173_0",
       "submissionId": "sub_1795953417009",
@@ -5919,5 +5971,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-11-29T11:57:33.872Z"
+  "updated_at": "2026-11-29T11:58:23.171Z"
 }
