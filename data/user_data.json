@@ -3794,10 +3794,10 @@
       "scorePercent": 90
     },
     {
-      "id": "sub_1796134027323",
-      "submittedAt": "2026-12-01T14:07:07.323Z",
-      "studentId": "mete",
-      "assignmentId": "asgn_mete_74",
+      "id": "sub_1796144165513",
+      "submittedAt": "2026-12-01T16:56:05.513Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_74",
       "testId": "orig-t1-test-43",
       "bookId": "orijinal-9",
       "themeName": "1. Tema: Sayılar",
@@ -3807,16 +3807,29 @@
       "pages": "67-68",
       "date": "2026-12-01",
       "qCount": 10,
-      "correct": 9,
+      "correct": 8,
       "wrong": 1,
-      "empty": 0,
+      "empty": 1,
       "durationMinutes": 15,
       "mode": "quick",
       "answers": [],
       "studentNote": "",
-      "questionPhotos": [],
-      "net": 8.75,
-      "scorePercent": 90
+      "questionPhotos": [
+        {
+          "id": "qimg_1796144075500_0",
+          "url": "/uploads/question_1796144075392_12dzzk.jpg",
+          "questionNo": "Soru 1",
+          "note": ""
+        },
+        {
+          "id": "qimg_1796144083994_0",
+          "url": "/uploads/question_1796144083870_ayks7y.jpg",
+          "questionNo": "Soru 2",
+          "note": ""
+        }
+      ],
+      "net": 7.75,
+      "scorePercent": 80
     }
   ],
   "mockExams": [
@@ -4006,6 +4019,46 @@
     }
   ],
   "unsolvedQuestions": [
+    {
+      "id": "qimg_1796144083994_0",
+      "submissionId": "sub_1796144165513",
+      "studentId": "ege",
+      "studentName": "Ege",
+      "testId": "orig-t1-test-43",
+      "assignmentId": "asgn_ege_74",
+      "themeName": "1. Tema: Sayılar",
+      "topicName": "1.5 Önerme, İşlem Özellikleri ve Özdeşlikler",
+      "testTitle": "Üslü Denklemler ve İç İçe Kökler Test 4",
+      "testNum": "Test 43",
+      "pages": "67-68",
+      "questionNo": "Soru 2",
+      "note": "",
+      "imageUrl": "/uploads/question_1796144083870_ayks7y.jpg",
+      "createdAt": "2026-12-01T16:56:05.513Z",
+      "status": "pending",
+      "teacherReply": "",
+      "teacherReplyAt": null
+    },
+    {
+      "id": "qimg_1796144075500_0",
+      "submissionId": "sub_1796144165513",
+      "studentId": "ege",
+      "studentName": "Ege",
+      "testId": "orig-t1-test-43",
+      "assignmentId": "asgn_ege_74",
+      "themeName": "1. Tema: Sayılar",
+      "topicName": "1.5 Önerme, İşlem Özellikleri ve Özdeşlikler",
+      "testTitle": "Üslü Denklemler ve İç İçe Kökler Test 4",
+      "testNum": "Test 43",
+      "pages": "67-68",
+      "questionNo": "Soru 1",
+      "note": "",
+      "imageUrl": "/uploads/question_1796144075392_12dzzk.jpg",
+      "createdAt": "2026-12-01T16:56:05.513Z",
+      "status": "pending",
+      "teacherReply": "",
+      "teacherReplyAt": null
+    },
     {
       "id": "q_1793714568084_6jy2r6",
       "createdAt": "2026-11-03T14:02:48.084Z",
@@ -6151,5 +6204,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-01T14:07:08.578Z"
+  "updated_at": "2026-12-01T16:56:06.728Z"
 }
