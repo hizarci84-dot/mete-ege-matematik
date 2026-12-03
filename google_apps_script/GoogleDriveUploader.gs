@@ -18,6 +18,9 @@ var WHATSAPP_GRUP_ID      = "120363414194493647@g.us";
 
 // Canlı Sunucu Adresiniz:
 var APP_SERVER_URL        = "https://mete-ege-matematik.onrender.com";
+
+// WhatsApp bağlantısı koparsa uyarı e-postası gönderilecek öğretmen adresi:
+var TEACHER_ALERT_EMAIL   = "hizarci84@gmail.com";
 // =========================================================================
 
 /**
@@ -206,13 +209,104 @@ function testWhatsAppGonder() {
   Logger.log("Test Sonucu: " + JSON.stringify(res));
 }
 
-function sendDaily1600WhatsApp() {
+function escapeHtmlForAlert(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+/**
+ * WhatsApp oturumu düştüğünde veya gönderim başarısız olduğunda Müfit Hoca'ya anında uyarı e-postası gönderir.
+ */
+function sendWhatsAppDisconnectAlertEmail(todayStr, reason, messageText) {
   try {
-    var todayStr = Utilities.formatDate(new Date(), "GMT+3", "yyyy-MM-dd");
+    var subject = "⚠️ [ACİL] WhatsApp Ödev Bildirimi Gönderilemedi — Bağlantı Koptu (" + todayStr + ")";
+    var safeReason = escapeHtmlForAlert(reason);
+    var safeMsg = escapeHtmlForAlert(messageText);
+
+    var htmlBody =
+      '<div style="font-family: Arial, sans-serif; max-width: 620px; margin: 0 auto; background: #ffffff; border: 1px solid #fecaca; border-radius: 12px; overflow: hidden;">' +
+        '<div style="background: #dc2626; color: #ffffff; padding: 18px 22px;">' +
+          '<h2 style="margin: 0; font-size: 18px;">⚠️ WhatsApp Bağlantısı Koptu — Ödev Gidemedi</h2>' +
+          '<p style="margin: 6px 0 0 0; font-size: 13px; opacity: 0.92;">Tarih: ' + escapeHtmlForAlert(todayStr) + ' • Saat 16:00 Otomatik Gönderim</p>' +
+        '</div>' +
+        '<div style="padding: 20px 22px; color: #1e293b; font-size: 14px; line-height: 1.6;">' +
+          '<p style="margin-top: 0;">Hocam, bugünün <strong>saat 16:00</strong> WhatsApp ödev bildirimi <strong>' + escapeHtmlForAlert(WHATSAPP_GRUP_ADI) + '</strong> grubuna gönderilemedi.</p>' +
+          '<div style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 12px 14px; border-radius: 6px; margin: 14px 0;">' +
+            '<strong>Teknik Hata / Durum:</strong><br/>' +
+            '<code style="font-size: 12px; color: #991b1b;">' + safeReason + '</code>' +
+          '</div>' +
+          '<p><strong>30 Saniyede Yeniden Bağlamak İçin:</strong></p>' +
+          '<ol style="padding-left: 20px; margin: 8px 0 16px 0;">' +
+            '<li><a href="https://console.green-api.com" style="color: #2563eb; font-weight: bold;">console.green-api.com</a> adresine girin ve <strong>' + escapeHtmlForAlert(GREEN_API_INSTANCE_ID) + '</strong> numaralı örneğe tıklayın.</li>' +
+            '<li>Telefonunuzdan <strong>WhatsApp → Bağlı Cihazlar → Cihaz Bağla</strong> diyerek QR kodu okutun.</li>' +
+          '</ol>' +
+          '<div style="margin: 18px 0; text-align: center;">' +
+            '<a href="https://console.green-api.com" style="display: inline-block; background: #16a34a; color: #ffffff; text-decoration: none; padding: 11px 22px; border-radius: 8px; font-weight: bold; font-size: 14px;">🔗 Green-API Panelini Aç (QR Bağla)</a>' +
+          '</div>' +
+          '<hr style="border: none; border-top: 1px solid #e2e8f0; margin: 20px 0;" />' +
+          '<p style="margin-bottom: 8px;"><strong>📋 Hemen Kopyalayıp Gruba Atabileceğiniz Bugünkü Ödev Metni:</strong></p>' +
+          '<pre style="background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px; white-space: pre-wrap; font-family: Arial, sans-serif; font-size: 13px; color: #0f172a; line-height: 1.5;">' + safeMsg + '</pre>' +
+        '</div>' +
+      '</div>';
+
+    var textBody =
+      "⚠️ ACİL: Saat 16:00 WhatsApp Ödev Bildirimi Gönderilemedi (" + todayStr + ")\n\n" +
+      "Sebep: " + reason + "\n\n" +
+      "Çözüm: https://console.green-api.com adresinden " + GREEN_API_INSTANCE_ID + " numaralı instance için WhatsApp QR kodunu tekrar okutunuz.\n\n" +
+      "--- BUGÜNKÜ ÖDEV METNİ (Kopyalayıp gruba atabilirsiniz) ---\n\n" +
+      messageText;
+
+    MailApp.sendEmail({
+      to: TEACHER_ALERT_EMAIL,
+      subject: subject,
+      htmlBody: htmlBody,
+      body: textBody
+    });
+
+    Logger.log("📧 WhatsApp kopma uyarısı e-posta olarak gönderildi: " + TEACHER_ALERT_EMAIL);
+    return true;
+  } catch (mailErr) {
+    Logger.log("❌ Uyarı e-postası gönderilirken hata oluştu: " + mailErr.toString());
+    return false;
+  }
+}
+
+function sendDaily1600WhatsApp() {
+  var todayStr = Utilities.formatDate(new Date(), "GMT+3", "yyyy-MM-dd");
+  var messageText = getDailyMessageText(todayStr);
+
+  try {
     Logger.log("⏰ Saat 16:00 WhatsApp Gönderimi Başladı: " + todayStr);
 
-    var messageText = getDailyMessageText(todayStr);
+    // 1. Önce Green-API oturum durumunu kontrol et
+    var stateUrl = GREEN_API_HOST + "/waInstance" + GREEN_API_INSTANCE_ID + "/getStateInstance/" + GREEN_API_TOKEN;
+    var stateResp = UrlFetchApp.fetch(stateUrl, {
+      method: "get",
+      muteHttpExceptions: true
+    });
+    var stateCode = stateResp.getResponseCode();
+    var stateBody = stateResp.getContentText();
+    var stateParsed = null;
+    try {
+      stateParsed = JSON.parse(stateBody);
+    } catch (_) {}
 
+    if (stateCode < 200 || stateCode >= 300 || !stateParsed || stateParsed.stateInstance !== "authorized") {
+      var disconnectReason = "WhatsApp oturumu kapalı / yetkisiz (HTTP " + stateCode + ", Durum: " + (stateParsed && stateParsed.stateInstance ? stateParsed.stateInstance : stateBody) + ")";
+      Logger.log("⚠️ " + disconnectReason);
+      var alerted = sendWhatsAppDisconnectAlertEmail(todayStr, disconnectReason, messageText);
+      return {
+        status: "error",
+        error: disconnectReason,
+        alertEmailSent: alerted,
+        date: todayStr
+      };
+    }
+
+    // 2. Oturum aktifse mesajı gruba gönder
     var greenUrl = GREEN_API_HOST + "/waInstance" + GREEN_API_INSTANCE_ID + "/sendMessage/" + GREEN_API_TOKEN;
     var greenPayload = {
       chatId: WHATSAPP_GRUP_ID,
@@ -226,13 +320,33 @@ function sendDaily1600WhatsApp() {
       muteHttpExceptions: true
     });
 
+    var httpCode = greenResp.getResponseCode();
     var resultText = greenResp.getContentText();
+    var resultParsed = null;
+    try {
+      resultParsed = JSON.parse(resultText);
+    } catch (_) {}
+
+    if (httpCode < 200 || httpCode >= 300 || !resultParsed || !resultParsed.idMessage) {
+      var sendFailReason = "Green-API sendMessage başarısız (HTTP " + httpCode + "): " + resultText;
+      Logger.log("❌ " + sendFailReason);
+      var alertSent = sendWhatsAppDisconnectAlertEmail(todayStr, sendFailReason, messageText);
+      return {
+        status: "error",
+        error: sendFailReason,
+        alertEmailSent: alertSent,
+        targetChatId: WHATSAPP_GRUP_ID,
+        date: todayStr
+      };
+    }
+
     Logger.log("✅ Green-API Yanıtı: " + resultText);
-    return { status: "success", response: resultText, targetChatId: WHATSAPP_GRUP_ID, date: todayStr };
+    return { status: "success", response: resultText, idMessage: resultParsed.idMessage, targetChatId: WHATSAPP_GRUP_ID, date: todayStr };
 
   } catch (err) {
     Logger.log("❌ WhatsApp Gönderim Hatası: " + err.toString());
-    return { status: "error", error: err.toString() };
+    var errAlertSent = sendWhatsAppDisconnectAlertEmail(todayStr, "Beklenmeyen betik hatası: " + err.toString(), messageText);
+    return { status: "error", error: err.toString(), alertEmailSent: errAlertSent, date: todayStr };
   }
 }
 
