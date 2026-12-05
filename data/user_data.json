@@ -4119,7 +4119,12 @@
       "createdAt": "2026-12-05T08:48:16.924Z",
       "status": "pending",
       "teacherReply": "",
-      "teacherReplyAt": null
+      "teacherReplyAt": null,
+      "driveFileUrl": "https://drive.google.com/file/d/1cBAsX6TuVtqeTq3NASyMNUpt5RcHlvHv/view?usp=drivesdk",
+      "driveDownloadUrl": "https://drive.google.com/uc?id=1cBAsX6TuVtqeTq3NASyMNUpt5RcHlvHv&export=download",
+      "driveFolder": "mete-ege yapılamayan sorular/2026-12-05",
+      "driveSyncedAt": "2026-12-05T08:48:22.986Z",
+      "updatedAt": "2026-12-05T08:48:22.986Z"
     },
     {
       "id": "q_1793714568084_6jy2r6",
@@ -6341,5 +6346,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-05T08:48:18.139Z"
+  "updated_at": "2026-12-05T08:48:24.238Z"
 }
