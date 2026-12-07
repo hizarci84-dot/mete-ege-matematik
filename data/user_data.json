@@ -4062,6 +4062,31 @@
       "questionPhotos": [],
       "net": 8.5,
       "scorePercent": 82
+    },
+    {
+      "id": "sub_1796673187297",
+      "submittedAt": "2026-12-07T19:53:07.297Z",
+      "studentId": "mete",
+      "assignmentId": "asgn_mete_82",
+      "testId": "cap-t1-tar-4",
+      "bookId": "cap-9",
+      "themeName": "1. Tema: Sayılar",
+      "topicName": "1.6 1. Tema Tarama Testleri",
+      "testTitle": "Sayılar Tema Tarama - Test 4",
+      "testNum": "Tema Tarama 4",
+      "pages": "76-77",
+      "date": "2026-12-07",
+      "qCount": 9,
+      "correct": 8,
+      "wrong": 1,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 7.75,
+      "scorePercent": 89
     }
   ],
   "mockExams": [
@@ -6496,5 +6521,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-07T19:24:35.682Z"
+  "updated_at": "2026-12-07T19:53:08.522Z"
 }
