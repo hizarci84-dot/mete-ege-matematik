@@ -4087,6 +4087,31 @@
       "questionPhotos": [],
       "net": 7.75,
       "scorePercent": 89
+    },
+    {
+      "id": "sub_1796750304211",
+      "submittedAt": "2026-12-08T17:18:24.211Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_83",
+      "testId": "cap-t1-tar-5",
+      "bookId": "cap-9",
+      "themeName": "1. Tema: Sayılar",
+      "topicName": "1.6 1. Tema Tarama Testleri",
+      "testTitle": "Sayılar Tema Tarama - Test 5",
+      "testNum": "Tema Tarama 5",
+      "pages": "78-79",
+      "date": "2026-12-08",
+      "qCount": 8,
+      "correct": 8,
+      "wrong": 0,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 8,
+      "scorePercent": 100
     }
   ],
   "mockExams": [
@@ -6521,5 +6546,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-07T19:53:08.522Z"
+  "updated_at": "2026-12-08T17:18:25.425Z"
 }
