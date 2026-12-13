@@ -4337,6 +4337,31 @@
       "questionPhotos": [],
       "net": 12,
       "scorePercent": 100
+    },
+    {
+      "id": "sub_1797185284028",
+      "submittedAt": "2026-12-13T18:08:04.028Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_88",
+      "testId": "cap-t2-ogr-3",
+      "bookId": "cap-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.1 Doğrusal Fonksiyonlar, Parçalı ve Sabit Fonksiyon",
+      "testTitle": "f(x) = ax + b Şeklinde Tanımlı Doğrusal Fonksiyonlar",
+      "testNum": "Öğreniyorum 3",
+      "pages": "90-91",
+      "date": "2026-12-12",
+      "qCount": 12,
+      "correct": 12,
+      "wrong": 0,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 12,
+      "scorePercent": 100
     }
   ],
   "mockExams": [
@@ -6834,5 +6859,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-13T17:49:56.681Z"
+  "updated_at": "2026-12-13T18:08:05.333Z"
 }
