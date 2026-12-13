@@ -4450,6 +4450,31 @@
       ],
       "net": 5,
       "scorePercent": 71
+    },
+    {
+      "id": "sub_1797186033655",
+      "submittedAt": "2026-12-13T18:20:33.655Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_89",
+      "testId": "orig-t2-test-2",
+      "bookId": "orijinal-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.1 Doğrusal Fonksiyonlar, Parçalı ve Sabit Fonksiyon",
+      "testTitle": "Doğrusal Fonksiyonlar Test 2",
+      "testNum": "Test 2",
+      "pages": "86-87",
+      "date": "2026-12-13",
+      "qCount": 8,
+      "correct": 7,
+      "wrong": 0,
+      "empty": 1,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 7,
+      "scorePercent": 88
     }
   ],
   "mockExams": [
@@ -6997,5 +7022,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-13T18:17:15.949Z"
+  "updated_at": "2026-12-13T18:20:34.931Z"
 }
