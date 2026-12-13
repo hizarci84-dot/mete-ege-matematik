@@ -4720,7 +4720,12 @@
       "createdAt": "2026-12-13T18:17:08.968Z",
       "status": "pending",
       "teacherReply": "",
-      "teacherReplyAt": null
+      "teacherReplyAt": null,
+      "driveFileUrl": "https://drive.google.com/file/d/1K_UftivtPIIWSr4s6sRXLDhEQfxgpUjm/view?usp=drivesdk",
+      "driveDownloadUrl": "https://drive.google.com/uc?id=1K_UftivtPIIWSr4s6sRXLDhEQfxgpUjm&export=download",
+      "driveFolder": "mete-ege yapılamayan sorular/2026-12-13",
+      "driveSyncedAt": "2026-12-13T18:17:14.740Z",
+      "updatedAt": "2026-12-13T18:17:14.740Z"
     },
     {
       "id": "qimg_1797185821229_0",
@@ -4740,7 +4745,12 @@
       "createdAt": "2026-12-13T18:17:08.968Z",
       "status": "pending",
       "teacherReply": "",
-      "teacherReplyAt": null
+      "teacherReplyAt": null,
+      "driveFileUrl": "https://drive.google.com/file/d/1mSaRpTpaJgpS4RVB9C-Bppyu2nRKVLZ_/view?usp=drivesdk",
+      "driveDownloadUrl": "https://drive.google.com/uc?id=1mSaRpTpaJgpS4RVB9C-Bppyu2nRKVLZ_&export=download",
+      "driveFolder": "mete-ege yapılamayan sorular/2026-12-13",
+      "driveSyncedAt": "2026-12-13T18:17:14.580Z",
+      "updatedAt": "2026-12-13T18:17:14.580Z"
     },
     {
       "id": "q_1793714568084_6jy2r6",
@@ -6987,5 +6997,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-13T18:17:10.210Z"
+  "updated_at": "2026-12-13T18:17:15.949Z"
 }
