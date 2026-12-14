@@ -4525,6 +4525,31 @@
       "questionPhotos": [],
       "net": 3,
       "scorePercent": 100
+    },
+    {
+      "id": "sub_1797258650412",
+      "submittedAt": "2026-12-14T14:30:50.412Z",
+      "studentId": "mete",
+      "assignmentId": "asgn_mete_78",
+      "testId": "orig-t1-test-47",
+      "bookId": "orijinal-9",
+      "themeName": "1. Tema: Sayılar",
+      "topicName": "1.5 Önerme, İşlem Özellikleri ve Özdeşlikler",
+      "testTitle": "Üslü Denklemler ve İç İçe Kökler Test 8",
+      "testNum": "Test 47",
+      "pages": "75-76",
+      "date": "2026-12-05",
+      "qCount": 4,
+      "correct": 4,
+      "wrong": 0,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 4,
+      "scorePercent": 100
     }
   ],
   "mockExams": [
@@ -7072,5 +7097,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-14T14:30:17.948Z"
+  "updated_at": "2026-12-14T14:30:51.658Z"
 }
