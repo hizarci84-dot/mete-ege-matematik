@@ -4638,6 +4638,38 @@
       "questionPhotos": [],
       "net": 10,
       "scorePercent": 100
+    },
+    {
+      "id": "sub_1797452847116",
+      "submittedAt": "2026-12-16T20:27:27.116Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_93",
+      "testId": "orig-t2-test-4",
+      "bookId": "orijinal-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.1 Doğrusal Fonksiyonlar, Parçalı ve Sabit Fonksiyon",
+      "testTitle": "Doğrusal Fonksiyonlar Test 4",
+      "testNum": "Test 4",
+      "pages": "90-91",
+      "date": "2026-12-16",
+      "qCount": 9,
+      "correct": 8,
+      "wrong": 0,
+      "empty": 1,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "İşaret inceleme tablosu kafamı karıştırdı",
+      "questionPhotos": [
+        {
+          "id": "qimg_1797452834486_0",
+          "url": "/uploads/question_1797452834178_c7j38n.jpg",
+          "questionNo": "Soru 1",
+          "note": ""
+        }
+      ],
+      "net": 8,
+      "scorePercent": 89
     }
   ],
   "mockExams": [
@@ -4890,6 +4922,26 @@
     }
   ],
   "unsolvedQuestions": [
+    {
+      "id": "qimg_1797452834486_0",
+      "submissionId": "sub_1797452847116",
+      "studentId": "ege",
+      "studentName": "Ege",
+      "testId": "orig-t2-test-4",
+      "assignmentId": "asgn_ege_93",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.1 Doğrusal Fonksiyonlar, Parçalı ve Sabit Fonksiyon",
+      "testTitle": "Doğrusal Fonksiyonlar Test 4",
+      "testNum": "Test 4",
+      "pages": "90-91",
+      "questionNo": "Soru 1",
+      "note": "",
+      "imageUrl": "/uploads/question_1797452834178_c7j38n.jpg",
+      "createdAt": "2026-12-16T20:27:27.116Z",
+      "status": "pending",
+      "teacherReply": "",
+      "teacherReplyAt": null
+    },
     {
       "id": "q_1793714568084_6jy2r6",
       "createdAt": "2026-11-03T14:02:48.084Z",
@@ -7235,5 +7287,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-16T15:30:05.230Z"
+  "updated_at": "2026-12-16T20:27:28.329Z"
 }
