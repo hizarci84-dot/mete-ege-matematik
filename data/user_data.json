@@ -4695,6 +4695,31 @@
       "questionPhotos": [],
       "net": 8,
       "scorePercent": 100
+    },
+    {
+      "id": "sub_1797530487023",
+      "submittedAt": "2026-12-17T18:01:27.023Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_94",
+      "testId": "cap-t2-ogr-6",
+      "bookId": "cap-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.1 Doğrusal Fonksiyonlar, Parçalı ve Sabit Fonksiyon",
+      "testTitle": "Fonksiyonların Parçalı Gösterimi - 1",
+      "testNum": "Öğreniyorum 6",
+      "pages": "96-97",
+      "date": "2026-12-17",
+      "qCount": 9,
+      "correct": 7,
+      "wrong": 0,
+      "empty": 2,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 7,
+      "scorePercent": 78
     }
   ],
   "mockExams": [
@@ -7317,5 +7342,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-17T13:37:12.729Z"
+  "updated_at": "2026-12-17T18:01:28.236Z"
 }
