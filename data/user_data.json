@@ -4670,6 +4670,31 @@
       ],
       "net": 8,
       "scorePercent": 89
+    },
+    {
+      "id": "sub_1797514631517",
+      "submittedAt": "2026-12-17T13:37:11.517Z",
+      "studentId": "mete",
+      "assignmentId": "asgn_mete_94",
+      "testId": "cap-t2-ogr-6",
+      "bookId": "cap-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.1 Doğrusal Fonksiyonlar, Parçalı ve Sabit Fonksiyon",
+      "testTitle": "Fonksiyonların Parçalı Gösterimi - 1",
+      "testNum": "Öğreniyorum 6",
+      "pages": "96-97",
+      "date": "2026-12-17",
+      "qCount": 8,
+      "correct": 8,
+      "wrong": 0,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 8,
+      "scorePercent": 100
     }
   ],
   "mockExams": [
@@ -4922,31 +4947,6 @@
     }
   ],
   "unsolvedQuestions": [
-    {
-      "id": "qimg_1797452834486_0",
-      "submissionId": "sub_1797452847116",
-      "studentId": "ege",
-      "studentName": "Ege",
-      "testId": "orig-t2-test-4",
-      "assignmentId": "asgn_ege_93",
-      "themeName": "2. Tema: Nicelikler ve Değişimler",
-      "topicName": "2.1 Doğrusal Fonksiyonlar, Parçalı ve Sabit Fonksiyon",
-      "testTitle": "Doğrusal Fonksiyonlar Test 4",
-      "testNum": "Test 4",
-      "pages": "90-91",
-      "questionNo": "Soru 1",
-      "note": "",
-      "imageUrl": "/uploads/question_1797452834178_c7j38n.jpg",
-      "createdAt": "2026-12-16T20:27:27.116Z",
-      "status": "pending",
-      "teacherReply": "",
-      "teacherReplyAt": null,
-      "driveFileUrl": "https://drive.google.com/file/d/1NTrhHbX13b1_Pk0Roa0LzdnBIXp8rKor/view?usp=drivesdk",
-      "driveDownloadUrl": "https://drive.google.com/uc?id=1NTrhHbX13b1_Pk0Roa0LzdnBIXp8rKor&export=download",
-      "driveFolder": "mete-ege yapılamayan sorular/2026-12-16",
-      "driveSyncedAt": "2026-12-16T20:27:32.317Z",
-      "updatedAt": "2026-12-16T20:27:32.317Z"
-    },
     {
       "id": "q_1793714568084_6jy2r6",
       "createdAt": "2026-11-03T14:02:48.084Z",
@@ -6824,6 +6824,31 @@
       "updatedAt": "2026-10-11T18:37:51.680Z"
     },
     {
+      "id": "qimg_1797452834486_0",
+      "submissionId": "sub_1797452847116",
+      "studentId": "ege",
+      "studentName": "Ege",
+      "testId": "orig-t2-test-4",
+      "assignmentId": "asgn_ege_93",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.1 Doğrusal Fonksiyonlar, Parçalı ve Sabit Fonksiyon",
+      "testTitle": "Doğrusal Fonksiyonlar Test 4",
+      "testNum": "Test 4",
+      "pages": "90-91",
+      "questionNo": "Soru 1",
+      "note": "",
+      "imageUrl": "/uploads/question_1797452834178_c7j38n.jpg",
+      "createdAt": "2026-12-16T20:27:27.116Z",
+      "status": "pending",
+      "teacherReply": "",
+      "teacherReplyAt": null,
+      "driveFileUrl": "https://drive.google.com/file/d/1NTrhHbX13b1_Pk0Roa0LzdnBIXp8rKor/view?usp=drivesdk",
+      "driveDownloadUrl": "https://drive.google.com/uc?id=1NTrhHbX13b1_Pk0Roa0LzdnBIXp8rKor&export=download",
+      "driveFolder": "mete-ege yapılamayan sorular/2026-12-16",
+      "driveSyncedAt": "2026-12-16T20:27:32.317Z",
+      "updatedAt": "2026-12-16T20:27:32.317Z"
+    },
+    {
       "id": "qimg_1797353902264_0",
       "submissionId": "sub_1797353904265",
       "studentId": "ege",
@@ -7292,5 +7317,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-16T20:27:33.591Z"
+  "updated_at": "2026-12-17T13:37:12.729Z"
 }
