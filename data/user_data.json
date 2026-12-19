@@ -4724,6 +4724,69 @@
   ],
   "mockExams": [
     {
+      "id": "mock_1797688962072_vmbt1v",
+      "createdAt": "2026-12-19T14:02:42.072Z",
+      "examType": "general",
+      "studentId": "mete",
+      "studentName": "Mete",
+      "examTitle": "Akademik gelişim analizi",
+      "publisher": "ÇAP Yayınları",
+      "date": "2026-12-19",
+      "subjects": [
+        {
+          "key": "turkce",
+          "name": "Türk Dili ve Edebiyatı",
+          "qCount": 30,
+          "correct": 28,
+          "wrong": 2,
+          "empty": 0,
+          "net": 27.5,
+          "scorePercent": 92
+        },
+        {
+          "key": "matematik",
+          "name": "Matematik",
+          "qCount": 30,
+          "correct": 24,
+          "wrong": 2,
+          "empty": 4,
+          "net": 23.5,
+          "scorePercent": 78
+        },
+        {
+          "key": "fen",
+          "name": "Fen Bilimleri (Fizik-Kimya-Biyo)",
+          "qCount": 30,
+          "correct": 29,
+          "wrong": 0,
+          "empty": 1,
+          "net": 29,
+          "scorePercent": 97
+        },
+        {
+          "key": "sosyal",
+          "name": "Sosyal Bilimler (Tar-Coğ-Din-Fel)",
+          "qCount": 30,
+          "correct": 30,
+          "wrong": 0,
+          "empty": 0,
+          "net": 30,
+          "scorePercent": 100
+        }
+      ],
+      "qCount": 120,
+      "correct": 111,
+      "wrong": 4,
+      "empty": 5,
+      "durationMinutes": 135,
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 110,
+      "scorePercent": 92,
+      "mathNet": 23.5,
+      "mathQCount": 30
+    },
+    {
       "id": "mock_1793714566876_15afqf",
       "createdAt": "2026-11-03T14:02:46.878Z",
       "examType": "general",
@@ -7342,5 +7405,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-17T18:01:28.236Z"
+  "updated_at": "2026-12-19T14:02:43.305Z"
 }
