@@ -4780,11 +4780,55 @@
       "empty": 5,
       "durationMinutes": 135,
       "studentNote": "",
-      "questionPhotos": [],
+      "questionPhotos": [
+        {
+          "id": "mock-photo-1797689004441-0",
+          "url": "/uploads/question_1797689003738_itjekj.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:03:24.441Z",
+          "label": "Matematik Sorusu #1"
+        },
+        {
+          "id": "mock-photo-1797689016231-0",
+          "url": "/uploads/question_1797689015516_kg4z83.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:03:36.231Z",
+          "label": "Matematik Sorusu #2"
+        },
+        {
+          "id": "mock-photo-1797689023907-0",
+          "url": "/uploads/question_1797689023137_d347av.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:03:43.907Z",
+          "label": "Matematik Sorusu #3"
+        },
+        {
+          "id": "mock-photo-1797689030873-0",
+          "url": "/uploads/question_1797689030125_6pfypa.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:03:50.873Z",
+          "label": "Matematik Sorusu #4"
+        },
+        {
+          "id": "mock-photo-1797689035890-0",
+          "url": "/uploads/question_1797689035171_tf0j4b.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:03:55.890Z",
+          "label": "Matematik Sorusu #5"
+        },
+        {
+          "id": "mock-photo-1797689045684-0",
+          "url": "/uploads/question_1797689044995_2hkq4e.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:04:05.684Z",
+          "label": "Matematik Sorusu #6"
+        }
+      ],
       "net": 110,
       "scorePercent": 92,
       "mathNet": 23.5,
-      "mathQCount": 30
+      "mathQCount": 30,
+      "updatedAt": "2026-12-19T14:04:10.691Z"
     },
     {
       "id": "mock_1793714566876_15afqf",
@@ -7405,5 +7449,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-19T14:02:43.305Z"
+  "updated_at": "2026-12-19T14:04:11.904Z"
 }
