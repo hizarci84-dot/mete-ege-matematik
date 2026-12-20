@@ -4745,6 +4745,31 @@
       "questionPhotos": [],
       "net": 5.75,
       "scorePercent": 86
+    },
+    {
+      "id": "sub_1797764381196",
+      "submittedAt": "2026-12-20T10:59:41.196Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_97",
+      "testId": "orig-t2-test-6",
+      "bookId": "orijinal-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.1 Doğrusal Fonksiyonlar, Parçalı ve Sabit Fonksiyon",
+      "testTitle": "Parçalı ve Sabit Fonksiyon Test 2",
+      "testNum": "Test 6",
+      "pages": "95-96",
+      "date": "2026-12-19",
+      "qCount": 10,
+      "correct": 8,
+      "wrong": 2,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 7.5,
+      "scorePercent": 80
     }
   ],
   "mockExams": [
@@ -7474,5 +7499,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-20T10:59:16.846Z"
+  "updated_at": "2026-12-20T10:59:42.410Z"
 }
