@@ -4720,116 +4720,34 @@
       "questionPhotos": [],
       "net": 7,
       "scorePercent": 78
+    },
+    {
+      "id": "sub_1797764355631",
+      "submittedAt": "2026-12-20T10:59:15.631Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_95",
+      "testId": "orig-t2-test-5",
+      "bookId": "orijinal-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.1 Doğrusal Fonksiyonlar, Parçalı ve Sabit Fonksiyon",
+      "testTitle": "Parçalı ve Sabit Fonksiyon Test 1",
+      "testNum": "Test 5",
+      "pages": "93-94",
+      "date": "2026-12-18",
+      "qCount": 7,
+      "correct": 6,
+      "wrong": 1,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 5.75,
+      "scorePercent": 86
     }
   ],
   "mockExams": [
-    {
-      "id": "mock_1797688962072_vmbt1v",
-      "createdAt": "2026-12-19T14:02:42.072Z",
-      "examType": "general",
-      "studentId": "mete",
-      "studentName": "Mete",
-      "examTitle": "Akademik gelişim analizi",
-      "publisher": "ÇAP Yayınları",
-      "date": "2026-12-19",
-      "subjects": [
-        {
-          "key": "turkce",
-          "name": "Türk Dili ve Edebiyatı",
-          "qCount": 30,
-          "correct": 28,
-          "wrong": 2,
-          "empty": 0,
-          "net": 27.5,
-          "scorePercent": 92
-        },
-        {
-          "key": "matematik",
-          "name": "Matematik",
-          "qCount": 30,
-          "correct": 24,
-          "wrong": 2,
-          "empty": 4,
-          "net": 23.5,
-          "scorePercent": 78
-        },
-        {
-          "key": "fen",
-          "name": "Fen Bilimleri (Fizik-Kimya-Biyo)",
-          "qCount": 30,
-          "correct": 29,
-          "wrong": 0,
-          "empty": 1,
-          "net": 29,
-          "scorePercent": 97
-        },
-        {
-          "key": "sosyal",
-          "name": "Sosyal Bilimler (Tar-Coğ-Din-Fel)",
-          "qCount": 30,
-          "correct": 30,
-          "wrong": 0,
-          "empty": 0,
-          "net": 30,
-          "scorePercent": 100
-        }
-      ],
-      "qCount": 120,
-      "correct": 111,
-      "wrong": 4,
-      "empty": 5,
-      "durationMinutes": 135,
-      "studentNote": "",
-      "questionPhotos": [
-        {
-          "id": "mock-photo-1797689004441-0",
-          "url": "/uploads/question_1797689003738_itjekj.jpg",
-          "subject": "Matematik",
-          "uploadedAt": "2026-12-19T14:03:24.441Z",
-          "label": "Matematik Sorusu #1"
-        },
-        {
-          "id": "mock-photo-1797689016231-0",
-          "url": "/uploads/question_1797689015516_kg4z83.jpg",
-          "subject": "Matematik",
-          "uploadedAt": "2026-12-19T14:03:36.231Z",
-          "label": "Matematik Sorusu #2"
-        },
-        {
-          "id": "mock-photo-1797689023907-0",
-          "url": "/uploads/question_1797689023137_d347av.jpg",
-          "subject": "Matematik",
-          "uploadedAt": "2026-12-19T14:03:43.907Z",
-          "label": "Matematik Sorusu #3"
-        },
-        {
-          "id": "mock-photo-1797689030873-0",
-          "url": "/uploads/question_1797689030125_6pfypa.jpg",
-          "subject": "Matematik",
-          "uploadedAt": "2026-12-19T14:03:50.873Z",
-          "label": "Matematik Sorusu #4"
-        },
-        {
-          "id": "mock-photo-1797689035890-0",
-          "url": "/uploads/question_1797689035171_tf0j4b.jpg",
-          "subject": "Matematik",
-          "uploadedAt": "2026-12-19T14:03:55.890Z",
-          "label": "Matematik Sorusu #5"
-        },
-        {
-          "id": "mock-photo-1797689045684-0",
-          "url": "/uploads/question_1797689044995_2hkq4e.jpg",
-          "subject": "Matematik",
-          "uploadedAt": "2026-12-19T14:04:05.684Z",
-          "label": "Matematik Sorusu #6"
-        }
-      ],
-      "net": 110,
-      "scorePercent": 92,
-      "mathNet": 23.5,
-      "mathQCount": 30,
-      "updatedAt": "2026-12-19T14:04:10.691Z"
-    },
     {
       "id": "mock_1793714566876_15afqf",
       "createdAt": "2026-11-03T14:02:46.878Z",
@@ -4950,6 +4868,113 @@
       "mathNet": 18.5,
       "mathQCount": 30,
       "updatedAt": "2026-11-03T14:04:08.087Z"
+    },
+    {
+      "id": "mock_1797688962072_vmbt1v",
+      "createdAt": "2026-12-19T14:02:42.072Z",
+      "examType": "general",
+      "studentId": "mete",
+      "studentName": "Mete",
+      "examTitle": "Akademik gelişim analizi",
+      "publisher": "ÇAP Yayınları",
+      "date": "2026-12-19",
+      "subjects": [
+        {
+          "key": "turkce",
+          "name": "Türk Dili ve Edebiyatı",
+          "qCount": 30,
+          "correct": 28,
+          "wrong": 2,
+          "empty": 0,
+          "net": 27.5,
+          "scorePercent": 92
+        },
+        {
+          "key": "matematik",
+          "name": "Matematik",
+          "qCount": 30,
+          "correct": 24,
+          "wrong": 2,
+          "empty": 4,
+          "net": 23.5,
+          "scorePercent": 78
+        },
+        {
+          "key": "fen",
+          "name": "Fen Bilimleri (Fizik-Kimya-Biyo)",
+          "qCount": 30,
+          "correct": 29,
+          "wrong": 0,
+          "empty": 1,
+          "net": 29,
+          "scorePercent": 97
+        },
+        {
+          "key": "sosyal",
+          "name": "Sosyal Bilimler (Tar-Coğ-Din-Fel)",
+          "qCount": 30,
+          "correct": 30,
+          "wrong": 0,
+          "empty": 0,
+          "net": 30,
+          "scorePercent": 100
+        }
+      ],
+      "qCount": 120,
+      "correct": 111,
+      "wrong": 4,
+      "empty": 5,
+      "durationMinutes": 135,
+      "studentNote": "",
+      "questionPhotos": [
+        {
+          "id": "mock-photo-1797689004441-0",
+          "url": "/uploads/question_1797689003738_itjekj.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:03:24.441Z",
+          "label": "Matematik Sorusu #1"
+        },
+        {
+          "id": "mock-photo-1797689016231-0",
+          "url": "/uploads/question_1797689015516_kg4z83.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:03:36.231Z",
+          "label": "Matematik Sorusu #2"
+        },
+        {
+          "id": "mock-photo-1797689023907-0",
+          "url": "/uploads/question_1797689023137_d347av.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:03:43.907Z",
+          "label": "Matematik Sorusu #3"
+        },
+        {
+          "id": "mock-photo-1797689030873-0",
+          "url": "/uploads/question_1797689030125_6pfypa.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:03:50.873Z",
+          "label": "Matematik Sorusu #4"
+        },
+        {
+          "id": "mock-photo-1797689035890-0",
+          "url": "/uploads/question_1797689035171_tf0j4b.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:03:55.890Z",
+          "label": "Matematik Sorusu #5"
+        },
+        {
+          "id": "mock-photo-1797689045684-0",
+          "url": "/uploads/question_1797689044995_2hkq4e.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2026-12-19T14:04:05.684Z",
+          "label": "Matematik Sorusu #6"
+        }
+      ],
+      "net": 110,
+      "scorePercent": 92,
+      "mathNet": 23.5,
+      "mathQCount": 30,
+      "updatedAt": "2026-12-19T14:04:10.691Z"
     },
     {
       "id": "mock_1797168205492_sx4icy",
@@ -7449,5 +7474,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-19T14:04:11.904Z"
+  "updated_at": "2026-12-20T10:59:16.846Z"
 }
