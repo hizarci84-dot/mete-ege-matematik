@@ -4899,6 +4899,69 @@
   ],
   "mockExams": [
     {
+      "id": "mock_1797958098575_cwuawo",
+      "createdAt": "2026-12-22T16:48:18.576Z",
+      "examType": "general",
+      "studentId": "ege",
+      "studentName": "Ege",
+      "examTitle": "Denme işlemediğimiz konular doğru olarak kabul edilmiştir",
+      "publisher": "ÇAP Yayınları",
+      "date": "2026-12-19",
+      "subjects": [
+        {
+          "key": "turkce",
+          "name": "Türk Dili ve Edebiyatı",
+          "qCount": 30,
+          "correct": 27,
+          "wrong": 0,
+          "empty": 3,
+          "net": 27,
+          "scorePercent": 90
+        },
+        {
+          "key": "matematik",
+          "name": "Matematik",
+          "qCount": 30,
+          "correct": 26,
+          "wrong": 0,
+          "empty": 4,
+          "net": 26,
+          "scorePercent": 87
+        },
+        {
+          "key": "fen",
+          "name": "Fen Bilimleri (Fizik-Kimya-Biyo)",
+          "qCount": 30,
+          "correct": 27,
+          "wrong": 0,
+          "empty": 3,
+          "net": 27,
+          "scorePercent": 90
+        },
+        {
+          "key": "sosyal",
+          "name": "Sosyal Bilimler (Tar-Coğ-Din-Fel)",
+          "qCount": 30,
+          "correct": 28,
+          "wrong": 0,
+          "empty": 2,
+          "net": 28,
+          "scorePercent": 93
+        }
+      ],
+      "qCount": 120,
+      "correct": 108,
+      "wrong": 0,
+      "empty": 12,
+      "durationMinutes": 135,
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 108,
+      "scorePercent": 90,
+      "mathNet": 26,
+      "mathQCount": 30
+    },
+    {
       "id": "mock_1793714566876_15afqf",
       "createdAt": "2026-11-03T14:02:46.878Z",
       "examType": "general",
@@ -7624,5 +7687,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-22T14:59:43.826Z"
+  "updated_at": "2026-12-22T16:48:19.813Z"
 }
