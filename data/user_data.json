@@ -5045,6 +5045,31 @@
       "questionPhotos": [],
       "net": 5,
       "scorePercent": 100
+    },
+    {
+      "id": "sub_1798293410876",
+      "submittedAt": "2026-12-26T13:56:50.876Z",
+      "studentId": "mete",
+      "assignmentId": "asgn_mete_106",
+      "testId": "cap-t2-ogr-8",
+      "bookId": "cap-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.2 Mutlak Değer Fonksiyonları",
+      "testTitle": "|x| Temel Mutlak Değer Fonksiyonu",
+      "testNum": "Öğreniyorum 8",
+      "pages": "103-104",
+      "date": "2026-12-26",
+      "qCount": 12,
+      "correct": 12,
+      "wrong": 0,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 12,
+      "scorePercent": 100
     }
   ],
   "mockExams": [
@@ -7837,5 +7862,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-26T13:53:41.527Z"
+  "updated_at": "2026-12-26T13:56:52.095Z"
 }
