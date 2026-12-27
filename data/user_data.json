@@ -5120,6 +5120,31 @@
       "questionPhotos": [],
       "net": 6,
       "scorePercent": 100
+    },
+    {
+      "id": "sub_1798361457182",
+      "submittedAt": "2026-12-27T08:50:57.182Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_105",
+      "testId": "orig-t2-test-13",
+      "bookId": "orijinal-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.1 Doğrusal Fonksiyonlar, Parçalı ve Sabit Fonksiyon",
+      "testTitle": "Fonksiyonlarda Dönüşümler Test 3",
+      "testNum": "Test 13",
+      "pages": "109-110",
+      "date": "2026-12-26",
+      "qCount": 5,
+      "correct": 5,
+      "wrong": 0,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 5,
+      "scorePercent": 100
     }
   ],
   "mockExams": [
@@ -7975,5 +8000,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-27T08:50:39.734Z"
+  "updated_at": "2026-12-27T08:50:58.395Z"
 }
