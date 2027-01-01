@@ -5320,6 +5320,31 @@
       "questionPhotos": [],
       "net": 8,
       "scorePercent": 100
+    },
+    {
+      "id": "sub_1798835293886",
+      "submittedAt": "2027-01-01T20:28:13.886Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_110",
+      "testId": "cap-t2-ogr-10",
+      "bookId": "cap-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.2 Mutlak Değer Fonksiyonları",
+      "testTitle": "f(x) = |ax + b| ± c Mutlak Değer Fonksiyonu",
+      "testNum": "Öğreniyorum 10",
+      "pages": "107-108",
+      "date": "2026-12-29",
+      "qCount": 12,
+      "correct": 12,
+      "wrong": 0,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 12,
+      "scorePercent": 100
     }
   ],
   "mockExams": [
@@ -8238,5 +8263,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2026-12-30T13:57:52.784Z"
+  "updated_at": "2027-01-01T20:28:15.189Z"
 }
