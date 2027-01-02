@@ -5505,11 +5505,76 @@
       "empty": 4,
       "durationMinutes": 165,
       "studentNote": "",
-      "questionPhotos": [],
+      "questionPhotos": [
+        {
+          "id": "mock-photo-1798888693335-0",
+          "url": "/uploads/question_1798888692513_eur4xd.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2027-01-02T11:18:13.335Z",
+          "label": "Matematik Sorusu #1"
+        },
+        {
+          "id": "mock-photo-1798888700577-0",
+          "url": "/uploads/question_1798888699722_tgh5z9.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2027-01-02T11:18:20.577Z",
+          "label": "Matematik Sorusu #2"
+        },
+        {
+          "id": "mock-photo-1798888707962-0",
+          "url": "/uploads/question_1798888707129_d280bd.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2027-01-02T11:18:27.962Z",
+          "label": "Matematik Sorusu #3"
+        },
+        {
+          "id": "mock-photo-1798888717364-0",
+          "url": "/uploads/question_1798888716438_4y760j.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2027-01-02T11:18:37.364Z",
+          "label": "Matematik Sorusu #4"
+        },
+        {
+          "id": "mock-photo-1798888723411-0",
+          "url": "/uploads/question_1798888722488_qskdon.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2027-01-02T11:18:43.411Z",
+          "label": "Matematik Sorusu #5"
+        },
+        {
+          "id": "mock-photo-1798888729555-0",
+          "url": "/uploads/question_1798888728638_fvfign.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2027-01-02T11:18:49.555Z",
+          "label": "Matematik Sorusu #6"
+        },
+        {
+          "id": "mock-photo-1798888747569-0",
+          "url": "/uploads/question_1798888746710_1nmeb0.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2027-01-02T11:19:07.569Z",
+          "label": "Matematik Sorusu #7"
+        },
+        {
+          "id": "mock-photo-1798888752589-0",
+          "url": "/uploads/question_1798888751699_f059re.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2027-01-02T11:19:12.589Z",
+          "label": "Matematik Sorusu #8"
+        },
+        {
+          "id": "mock-photo-1798888758231-0",
+          "url": "/uploads/question_1798888757178_d4doxs.jpg",
+          "subject": "Matematik",
+          "uploadedAt": "2027-01-02T11:19:18.231Z",
+          "label": "Matematik Sorusu #9"
+        }
+      ],
       "net": 93.5,
       "scorePercent": 78,
       "mathNet": 19.75,
-      "mathQCount": 30
+      "mathQCount": 30,
+      "updatedAt": "2027-01-02T11:19:20.796Z"
     },
     {
       "id": "mock_1793714566876_15afqf",
@@ -8426,5 +8491,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2027-01-02T11:13:33.727Z"
+  "updated_at": "2027-01-02T11:19:22.030Z"
 }
