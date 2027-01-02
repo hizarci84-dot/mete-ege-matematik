@@ -5449,6 +5449,69 @@
   ],
   "mockExams": [
     {
+      "id": "mock_1798888412429_yz6yeq",
+      "createdAt": "2027-01-02T11:13:32.429Z",
+      "examType": "general",
+      "studentId": "mete",
+      "studentName": "Mete",
+      "examTitle": "Süreç değerlendirme 1",
+      "publisher": "Eksen",
+      "date": "2027-01-02",
+      "subjects": [
+        {
+          "key": "turkce",
+          "name": "Türk Dili ve Edebiyatı",
+          "qCount": 30,
+          "correct": 25,
+          "wrong": 5,
+          "empty": 0,
+          "net": 23.75,
+          "scorePercent": 79
+        },
+        {
+          "key": "matematik",
+          "name": "Matematik",
+          "qCount": 30,
+          "correct": 21,
+          "wrong": 5,
+          "empty": 4,
+          "net": 19.75,
+          "scorePercent": 66
+        },
+        {
+          "key": "fen",
+          "name": "Fen Bilimleri (Fizik-Kimya-Biyo)",
+          "qCount": 30,
+          "correct": 26,
+          "wrong": 4,
+          "empty": 0,
+          "net": 25,
+          "scorePercent": 83
+        },
+        {
+          "key": "sosyal",
+          "name": "Sosyal Bilimler (Tar-Coğ-Din-Fel)",
+          "qCount": 30,
+          "correct": 26,
+          "wrong": 4,
+          "empty": 0,
+          "net": 25,
+          "scorePercent": 83
+        }
+      ],
+      "qCount": 120,
+      "correct": 98,
+      "wrong": 18,
+      "empty": 4,
+      "durationMinutes": 165,
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 93.5,
+      "scorePercent": 78,
+      "mathNet": 19.75,
+      "mathQCount": 30
+    },
+    {
       "id": "mock_1793714566876_15afqf",
       "createdAt": "2026-11-03T14:02:46.878Z",
       "examType": "general",
@@ -8363,5 +8426,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2027-01-02T10:05:06.441Z"
+  "updated_at": "2027-01-02T11:13:33.727Z"
 }
