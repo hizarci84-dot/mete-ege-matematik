@@ -5420,6 +5420,31 @@
       "questionPhotos": [],
       "net": 6,
       "scorePercent": 67
+    },
+    {
+      "id": "sub_1798884305228",
+      "submittedAt": "2027-01-02T10:05:05.228Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_115",
+      "testId": "cap-t2-ogr-11",
+      "bookId": "cap-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.3 Denklem ve Eşitsizlikler",
+      "testTitle": "Birinci Dereceden Bir Bilinmeyenli Denklemler",
+      "testNum": "Öğreniyorum 11",
+      "pages": "112-113",
+      "date": "2027-01-02",
+      "qCount": 14,
+      "correct": 13,
+      "wrong": 1,
+      "empty": 0,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 12.75,
+      "scorePercent": 93
     }
   ],
   "mockExams": [
@@ -8338,5 +8363,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2027-01-02T09:53:20.225Z"
+  "updated_at": "2027-01-02T10:05:06.441Z"
 }
