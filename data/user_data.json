@@ -5395,6 +5395,31 @@
       "questionPhotos": [],
       "net": 10,
       "scorePercent": 91
+    },
+    {
+      "id": "sub_1798883598987",
+      "submittedAt": "2027-01-02T09:53:18.987Z",
+      "studentId": "ege",
+      "assignmentId": "asgn_ege_114",
+      "testId": "orig-t2-test-18",
+      "bookId": "orijinal-9",
+      "themeName": "2. Tema: Nicelikler ve Değişimler",
+      "topicName": "2.2 Mutlak Değer Fonksiyonları",
+      "testTitle": "Mutlak Değerli Fonksiyonlar Test 5",
+      "testNum": "Test 18",
+      "pages": "120-121",
+      "date": "2027-01-02",
+      "qCount": 9,
+      "correct": 6,
+      "wrong": 0,
+      "empty": 3,
+      "durationMinutes": 15,
+      "mode": "quick",
+      "answers": [],
+      "studentNote": "",
+      "questionPhotos": [],
+      "net": 6,
+      "scorePercent": 67
     }
   ],
   "mockExams": [
@@ -8313,5 +8338,5 @@
     "emailMissingAssignmentEnabled": true,
     "emailMissingAssignmentTime": "15:00"
   },
-  "updated_at": "2027-01-01T20:36:25.199Z"
+  "updated_at": "2027-01-02T09:53:20.225Z"
 }
